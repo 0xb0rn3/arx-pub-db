@@ -23,3 +23,4 @@
 #
 kernel-builder|https://github.com/0xb0rn3/kernel-builder|tool|arx Kernel Tuner (akt): cross-distro kernel build with a config gate + web GUI|0xb0rn3|commit=9736961a2b2bbe4dbc11c35da6aee6d05db7e4ce
 deathstr0ke|https://github.com/0xb0rn3/deathstr0ke|tool|Emergency anti-forensics: duress crypto-erase, pre-boot LUKS hook, PAM trigger|0xb0rn3|commit=ccc094fc75c27770e69a6ecfd67c842793ec6181
+plexo|https://github.com/thearxos/plexo|tool|Plexo download manager, ArxOS community build: audited fork, every upstream release reviewed, scanned and rebuilt (upstream anmolkapil/plexo, MIT)|thearxos|commit=5ea4907a80d4f8857f68bbcf9f604577a3834245
